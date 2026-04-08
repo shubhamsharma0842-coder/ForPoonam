@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poonam Immigration – Your Gateway to Global Opportunities</title>
+<meta name="description" content="Poonam Immigration is a trusted visa and immigration consultancy offering expert guidance for Canada, Australia, Germany, UK, USA, and New Zealand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0a1628;
+  --blue: #1a56db;
+  --blue-mid: #2563eb;
+  --sky: #3b82f6;
+  --accent: #f59e0b;
+  --accent-light: #fef3c7;
+  --white: #ffffff;
+  --off-white: #f8faff;
+  --light: #e8f0fe;
+  --muted: #64748b;
+  --text: #1e293b;
+  --border: #e2e8f0;
+  --radius: 16px;
+  --shadow: 0 4px 24px rgba(26,86,219,0.10);
+  --shadow-lg: 0 16px 48px rgba(26,86,219,0.15);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 1000;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 clamp(1rem,5vw,3rem);
+  display: flex; align-items: center; justify-content: space-between;
+  height: 68px;
+  transition: box-shadow .3s;
+}
+nav.scrolled { box-shadow: 0 2px 20px rgba(26,86,219,.12); }
+
+.nav-logo {
+  display: flex; align-items: center; gap: .6rem;
+  text-decoration: none;
+}
+.nav-logo-icon {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: linear-gradient(135deg,var(--blue),var(--sky));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; color: #fff;
+}
+.nav-logo-text { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--navy); line-height: 1.1; }
+.nav-logo-text span { display: block; font-family: 'DM Sans', sans-serif; font-size: .65rem; color: var(--muted); font-weight: 500; letter-spacing: .05em; text-transform: uppercase; }
+
+.nav-links { display: flex; align-items: center; gap: .25rem; }
+.nav-links a {
+  text-decoration: none; color: var(--text); font-size: .88rem; font-weight: 500;
+  padding: .45rem .8rem; border-radius: 8px; transition: all .2s;
+}
+.nav-links a:hover { background: var(--light); color: var(--blue); }
+
+.nav-cta {
+  background: var(--blue); color: #fff !important; border-radius: 10px !important;
+  padding: .5rem 1.1rem !important;
+}
+.nav-cta:hover { background: var(--navy) !important; color: #fff !important; }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: .5rem; }
+.hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: .3s; }
+
+.mobile-nav {
+  display: none; flex-direction: column; gap: .25rem;
+  padding: 1rem clamp(1rem,5vw,3rem) 1.5rem;
+  background: var(--white); border-bottom: 1px solid var(--border);
+}
+.mobile-nav a {
+  text-decoration: none; color: var(--text); font-size: .95rem; font-weight: 500;
+  padding: .7rem 1rem; border-radius: 10px;
+}
+.mobile-nav a:hover { background: var(--light); color: var(--blue); }
+.mobile-nav .nav-cta { background: var(--blue); color: #fff; text-align: center; margin-top: .5rem; }
+
+/* ── HERO ── */
+.hero {
+  min-height: calc(100vh - 68px);
+  background: linear-gradient(135deg, var(--navy) 0%, #0f2a5c 50%, #1a3a7a 100%);
+  position: relative; overflow: hidden;
+  display: flex; align-items: center;
+  padding: 5rem clamp(1rem,8vw,6rem);
+}
+.hero-bg-pattern {
+  position: absolute; inset: 0; opacity: .07;
+  background-image: radial-gradient(circle at 1px 1px, #fff 1px, transparent 0);
+  background-size: 40px 40px;
+}
+.hero-globe {
+  position: absolute; right: -5%; top: 50%; transform: translateY(-50%);
+  width: clamp(300px, 45vw, 650px); height: clamp(300px, 45vw, 650px);
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(59,130,246,.25), rgba(26,86,219,.1));
+  border: 1px solid rgba(255,255,255,.1);
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-globe::before {
+  content: ''; position: absolute; inset: 40px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.07);
+}
+.hero-globe::after {
+  content: '🌐'; font-size: clamp(80px,12vw,160px); opacity: .3;
+}
+.hero-content { position: relative; z-index: 2; max-width: 640px; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: .5rem;
+  background: rgba(245,158,11,.15); border: 1px solid rgba(245,158,11,.3);
+  color: var(--accent); padding: .4rem .9rem; border-radius: 100px;
+  font-size: .8rem; font-weight: 600; letter-spacing: .04em;
+  text-transform: uppercase; margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  color: var(--white); line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+.hero h1 em { font-style: italic; color: #93c5fd; }
+.hero p {
+  font-size: clamp(.95rem, 1.5vw, 1.1rem); color: rgba(255,255,255,.75);
+  line-height: 1.7; margin-bottom: 2rem; max-width: 520px;
+}
+.hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--accent); color: var(--navy);
+  font-weight: 700; font-size: .95rem;
+  padding: .85rem 1.8rem; border-radius: 12px; border: none;
+  cursor: pointer; text-decoration: none; transition: all .25s;
+  display: inline-flex; align-items: center; gap: .5rem;
+}
+.btn-primary:hover { background: #d97706; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,158,11,.35); }
+.btn-outline {
+  background: transparent; color: var(--white);
+  font-weight: 600; font-size: .95rem;
+  padding: .85rem 1.8rem; border-radius: 12px;
+  border: 1.5px solid rgba(255,255,255,.35);
+  cursor: pointer; text-decoration: none; transition: all .25s;
+}
+.btn-outline:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.6); }
+.hero-stats {
+  display: flex; gap: 2.5rem; margin-top: 3rem; flex-wrap: wrap;
+}
+.hero-stat .num {
+  font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--white);
+}
+.hero-stat .lbl { font-size: .78rem; color: rgba(255,255,255,.55); font-weight: 500; text-transform: uppercase; letter-spacing: .05em; }
+
+/* ── SECTIONS COMMON ── */
+section { padding: 5.5rem clamp(1rem,8vw,6rem); }
+.section-tag {
+  display: inline-block; font-size: .75rem; font-weight: 700;
+  color: var(--blue); background: var(--light); border-radius: 100px;
+  padding: .3rem .85rem; letter-spacing: .07em; text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+}
+.section-sub {
+  font-size: clamp(.9rem,1.4vw,1rem); color: var(--muted);
+  max-width: 560px; line-height: 1.7;
+}
+.section-header { margin-bottom: 3.5rem; }
+.section-header.centered { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.section-header.centered .section-sub { text-align: center; }
+
+/* ── ABOUT ── */
+.about-wrap {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+}
+.about-img-box {
+  position: relative; border-radius: 24px; overflow: hidden;
+  background: linear-gradient(135deg, #e8f0fe, #dbeafe);
+  aspect-ratio: 4/3;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 6rem;
+}
+.about-img-box::before {
+  content: ''; position: absolute;
+  bottom: -20px; right: -20px; width: 140px; height: 140px;
+  background: var(--accent); border-radius: 50%; opacity: .12;
+}
+.about-float {
+  position: absolute; bottom: 20px; left: 20px;
+  background: var(--white); border-radius: 14px; padding: 1rem 1.3rem;
+  box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: .8rem;
+}
+.about-float-icon { font-size: 1.8rem; }
+.about-float-text .num { font-family: 'DM Serif Display', serif; font-size: 1.4rem; color: var(--navy); }
+.about-float-text .lbl { font-size: .72rem; color: var(--muted); font-weight: 500; }
+.about-pills { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+.about-pill {
+  display: flex; align-items: center; gap: .4rem;
+  background: var(--light); color: var(--blue);
+  padding: .4rem .9rem; border-radius: 100px;
+  font-size: .82rem; font-weight: 600;
+}
+
+/* ── SERVICES ── */
+.services-bg { background: var(--off-white); }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.service-card {
+  background: var(--white); border-radius: var(--radius);
+  padding: 1.8rem; border: 1.5px solid var(--border);
+  transition: all .3s; cursor: default; position: relative; overflow: hidden;
+}
+.service-card::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, var(--blue), var(--sky));
+  opacity: 0; transition: opacity .3s;
+}
+.service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--sky); }
+.service-card:hover::before { opacity: .04; }
+.service-card > * { position: relative; z-index: 1; }
+.flag { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+.service-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: .5rem; }
+.service-card p { font-size: .85rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; }
+.visa-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.visa-tag {
+  font-size: .72rem; font-weight: 600;
+  background: var(--light); color: var(--blue);
+  padding: .2rem .6rem; border-radius: 6px;
+}
+.service-link {
+  display: inline-flex; align-items: center; gap: .3rem;
+  color: var(--blue); font-size: .84rem; font-weight: 600;
+  text-decoration: none; margin-top: 1rem; transition: gap .2s;
+}
+.service-link:hover { gap: .6rem; }
+
+/* ── JOB ASSISTANCE ── */
+.job-wrap {
+  background: linear-gradient(135deg, var(--navy), #0f2a5c);
+  border-radius: 24px; padding: clamp(2rem,5vw,4rem);
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center;
+}
+.job-text .section-title { color: var(--white); }
+.job-text .section-sub { color: rgba(255,255,255,.65); max-width: 100%; }
+.job-features { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+.job-feature {
+  display: flex; align-items: flex-start; gap: 1rem;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  padding: 1rem 1.2rem; border-radius: 12px;
+}
+.job-feature-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: rgba(59,130,246,.2); color: #93c5fd;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; flex-shrink: 0;
+}
+.job-feature h4 { font-size: .9rem; font-weight: 600; color: var(--white); margin-bottom: .25rem; }
+.job-feature p { font-size: .8rem; color: rgba(255,255,255,.5); line-height: 1.5; }
+.job-img {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem;
+  align-items: center; text-align: center;
+}
+.job-img-emoji { font-size: 5rem; }
+.job-img h3 { font-family: 'DM Serif Display', serif; font-size: 1.4rem; color: var(--white); }
+.job-img p { font-size: .85rem; color: rgba(255,255,255,.55); line-height: 1.6; }
+.job-img .btn-primary { margin-top: .5rem; }
+
+/* ── PROCESS ── */
+.process-bg { background: var(--off-white); }
+.process-steps {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative;
+}
+.process-steps::before {
+  content: ''; position: absolute; top: 38px; left: 12.5%; right: 12.5%; height: 2px;
+  background: linear-gradient(90deg, var(--blue), var(--sky));
+}
+.process-step { text-align: center; padding: 0 1rem; }
+.step-num {
+  width: 76px; height: 76px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--sky));
+  color: var(--white); font-family: 'DM Serif Display', serif; font-size: 1.6rem;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 1.2rem; box-shadow: 0 8px 24px rgba(26,86,219,.3);
+  position: relative; z-index: 1;
+}
+.process-step h4 { font-size: .95rem; font-weight: 700; color: var(--navy); margin-bottom: .5rem; }
+.process-step p { font-size: .82rem; color: var(--muted); line-height: 1.6; }
+
+/* ── TESTIMONIALS ── */
+.testimonials-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap: 1.5rem;
+}
+.testimonial-card {
+  background: var(--white); border: 1.5px solid var(--border);
+  border-radius: var(--radius); padding: 1.8rem;
+  transition: box-shadow .3s;
+}
+.testimonial-card:hover { box-shadow: var(--shadow-lg); }
+.stars { color: var(--accent); font-size: .95rem; margin-bottom: .8rem; }
+.testimonial-card blockquote {
+  font-size: .9rem; line-height: 1.7; color: var(--text);
+  margin-bottom: 1.2rem; font-style: italic;
+}
+.reviewer { display: flex; align-items: center; gap: .8rem; }
+.reviewer-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--sky));
+  display: flex; align-items: center; justify-content: center;
+  color: var(--white); font-weight: 700; font-size: .9rem;
+}
+.reviewer-name { font-weight: 700; font-size: .88rem; color: var(--navy); }
+.reviewer-loc { font-size: .75rem; color: var(--muted); }
+
+/* ── FAQ ── */
+.faq-bg { background: var(--off-white); }
+.faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: .75rem; }
+.faq-item {
+  background: var(--white); border: 1.5px solid var(--border); border-radius: 14px; overflow: hidden;
+}
+.faq-q {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 1.4rem; text-align: left;
+  font-family: 'DM Sans', sans-serif; font-size: .95rem; font-weight: 600; color: var(--navy);
+}
+.faq-icon {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--light); color: var(--blue);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0; transition: transform .3s;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height .35s ease;
+  padding: 0 1.4rem;
+}
+.faq-a p { padding-bottom: 1.2rem; font-size: .88rem; color: var(--muted); line-height: 1.7; }
+
+/* ── CONTACT ── */
+.contact-wrap {
+  display: grid; grid-template-columns: 1fr 1.3fr; gap: 5rem; align-items: start;
+}
+.contact-info h3 { font-family: 'DM Serif Display', serif; font-size: 1.6rem; color: var(--navy); margin-bottom: .75rem; }
+.contact-info p { font-size: .9rem; color: var(--muted); line-height: 1.7; margin-bottom: 2rem; }
+.contact-items { display: flex; flex-direction: column; gap: 1rem; }
+.contact-item {
+  display: flex; align-items: center; gap: 1rem;
+  padding: .9rem 1.1rem; border-radius: 12px; background: var(--off-white); border: 1px solid var(--border);
+}
+.contact-item-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: var(--light); color: var(--blue);
+  display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0;
+}
+.contact-item-text .label { font-size: .72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.contact-item-text .val { font-size: .88rem; font-weight: 600; color: var(--navy); }
+.whatsapp-btn {
+  display: flex; align-items: center; gap: .7rem;
+  background: #25D366; color: #fff;
+  padding: .85rem 1.4rem; border-radius: 12px;
+  font-weight: 700; font-size: .9rem; text-decoration: none;
+  margin-top: 1.5rem; transition: all .25s; width: fit-content;
+}
+.whatsapp-btn:hover { background: #1da851; transform: translateY(-2px); }
+.contact-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: .4rem; }
+.form-group label { font-size: .8rem; font-weight: 600; color: var(--navy); }
+.form-group input, .form-group textarea, .form-group select {
+  padding: .8rem 1rem; border: 1.5px solid var(--border);
+  border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: .9rem; color: var(--text);
+  background: var(--white); outline: none; transition: border-color .2s;
+  resize: vertical;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  border-color: var(--blue);
+}
+.form-submit {
+  background: var(--blue); color: var(--white);
+  border: none; border-radius: 12px;
+  padding: .9rem 2rem; font-family: 'DM Sans', sans-serif;
+  font-size: .95rem; font-weight: 700; cursor: pointer; transition: all .25s;
+  align-self: flex-start;
+}
+.form-submit:hover { background: var(--navy); transform: translateY(-2px); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--navy);
+  padding: 4rem clamp(1rem,8vw,6rem) 2rem;
+}
+.footer-top {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 3rem;
+  padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,.1);
+  margin-bottom: 2rem;
+}
+.footer-brand p { font-size: .85rem; color: rgba(255,255,255,.5); line-height: 1.7; margin-top: .75rem; max-width: 300px; }
+.footer-col h4 { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: rgba(255,255,255,.4); margin-bottom: 1.2rem; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: .5rem; }
+.footer-col ul li a { text-decoration: none; color: rgba(255,255,255,.65); font-size: .85rem; transition: color .2s; }
+.footer-col ul li a:hover { color: var(--white); }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.footer-bottom p { font-size: .8rem; color: rgba(255,255,255,.35); }
+.footer-socials { display: flex; gap: .5rem; }
+.footer-social {
+  width: 34px; height: 34px; border-radius: 8px;
+  background: rgba(255,255,255,.07); color: rgba(255,255,255,.6);
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; font-size: .85rem; transition: all .2s;
+}
+.footer-social:hover { background: var(--blue); color: var(--white); }
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 999;
+  width: 58px; height: 58px; border-radius: 50%;
+  background: #25D366; color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; text-decoration: none;
+  box-shadow: 0 4px 20px rgba(37,211,102,.4);
+  transition: transform .25s; animation: pulse-wa 2.5s infinite;
+}
+.wa-float:hover { transform: scale(1.1); }
+@keyframes pulse-wa {
+  0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,.4); }
+  50% { box-shadow: 0 4px 30px rgba(37,211,102,.7); }
+}
+
+/* ── SUCCESS TOAST ── */
+.toast {
+  position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(80px);
+  background: var(--navy); color: var(--white);
+  padding: .9rem 1.8rem; border-radius: 14px; font-size: .88rem; font-weight: 600;
+  display: flex; align-items: center; gap: .6rem;
+  box-shadow: var(--shadow-lg); transition: transform .4s cubic-bezier(.34,1.56,.64,1);
+  z-index: 9999;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .about-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+  .about-img-box { max-width: 480px; }
+  .job-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+  .contact-wrap { grid-template-columns: 1fr; gap: 3rem; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .process-steps::before { display: none; }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .hero { padding: 3rem 1.25rem; text-align: center; }
+  .hero-globe { display: none; }
+  .hero-btns { justify-content: center; }
+  .hero-stats { justify-content: center; }
+  .form-row { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 480px) {
+  section { padding: 3.5rem 1.25rem; }
+  .process-steps { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#home" class="nav-logo">
+    <div class="nav-logo-icon">✈️</div>
+    <div class="nav-logo-text">Poonam Immigration<span>Visa & Immigration Experts</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#job">Job Assist</a>
+    <a href="#process">Process</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-cta">Free Consultation</a>
+  </div>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about" onclick="closeMenu()">About Us</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#job" onclick="closeMenu()">Job Assistance</a>
+  <a href="#process" onclick="closeMenu()">Our Process</a>
+  <a href="#testimonials" onclick="closeMenu()">Testimonials</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#contact" class="nav-cta" onclick="closeMenu()">📅 Book Free Consultation</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-globe"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🏆 Trusted by 5,000+ Clients</div>
+    <h1>Your Gateway to <em>Global Opportunities</em></h1>
+    <p>Expert visa and immigration consultancy for Canada, Australia, UK, USA, Germany, and New Zealand. We handle the paperwork — you pack your bags.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">📅 Book Free Consultation</a>
+      <a href="#services" class="btn-outline">Explore Services →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">5,000+</div><div class="lbl">Visas Approved</div></div>
+      <div class="hero-stat"><div class="num">12+</div><div class="lbl">Years Experience</div></div>
+      <div class="hero-stat"><div class="num">98%</div><div class="lbl">Success Rate</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lbl">Countries</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-img-box">
+      🌍
+      <div class="about-float">
+        <div class="about-float-icon">🎯</div>
+        <div class="about-float-text">
+          <div class="num">98%</div>
+          <div class="lbl">Success Rate</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section-tag">About Us</div>
+      <h2 class="section-title">We Turn Your Immigration Dream Into Reality</h2>
+      <p class="section-sub">Founded over a decade ago, Poonam Immigration has helped thousands of individuals and families successfully relocate abroad. We believe everyone deserves a fair shot at a better life — and we're here to make that journey smooth, transparent, and stress-free.</p>
+      <p class="section-sub" style="margin-top:1rem;">Our team of certified immigration consultants stays up-to-date with the latest immigration laws and policies across multiple countries, giving you the most accurate and reliable guidance at every step.</p>
+      <div class="about-pills">
+        <span class="about-pill">✅ ICCRC Certified Consultants</span>
+        <span class="about-pill">✅ End-to-End Support</span>
+        <span class="about-pill">✅ 100% Transparent Process</span>
+        <span class="about-pill">✅ Multilingual Team</span>
+        <span class="about-pill">✅ Free Initial Consultation</span>
+      </div>
+      <a href="#contact" class="btn-primary" style="margin-top:2rem;display:inline-flex;">Get in Touch →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services-bg">
+  <div class="section-header centered">
+    <div class="section-tag">Our Services</div>
+    <h2 class="section-title">Immigration Services for Top Destinations</h2>
+    <p class="section-sub">Whether you're looking for permanent residency, a student visa, or a work permit, we have the expertise to guide you through every process.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <span class="flag">🇨🇦</span>
+      <h3>Canada Immigration</h3>
+      <p>Canada offers one of the most accessible immigration systems. From Express Entry to PNP, we guide you through every pathway.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">Permanent Residency</span>
+        <span class="visa-tag">Student Visa</span>
+        <span class="visa-tag">Work Permit</span>
+        <span class="visa-tag">Express Entry</span>
+        <span class="visa-tag">Family Sponsorship</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+    <div class="service-card">
+      <span class="flag">🇦🇺</span>
+      <h3>Australia Immigration</h3>
+      <p>Migrate to the land down under with skilled migration, student visas, or permanent residency through Australia's points-based system.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">Skilled Migration</span>
+        <span class="visa-tag">Student Visa</span>
+        <span class="visa-tag">Work Visa</span>
+        <span class="visa-tag">Spouse Visa</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+    <div class="service-card">
+      <span class="flag">🇩🇪</span>
+      <h3>Germany Immigration</h3>
+      <p>Germany is Europe's economic powerhouse. Take advantage of the Job Seeker Visa, Skilled Worker Act, and Blue Card options.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">Job Seeker Visa</span>
+        <span class="visa-tag">Student Visa</span>
+        <span class="visa-tag">EU Blue Card</span>
+        <span class="visa-tag">Work Permit</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+    <div class="service-card">
+      <span class="flag">🇬🇧</span>
+      <h3>UK Immigration</h3>
+      <p>Explore the UK's points-based system for skilled workers, international students, and family reunification pathways.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">Skilled Worker Visa</span>
+        <span class="visa-tag">Student Visa</span>
+        <span class="visa-tag">ILR</span>
+        <span class="visa-tag">Family Visa</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+    <div class="service-card">
+      <span class="flag">🇺🇸</span>
+      <h3>USA Immigration</h3>
+      <p>Navigate the complex US immigration system with confidence — from H1B work visas to Green Cards and citizenship pathways.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">H1B Visa</span>
+        <span class="visa-tag">Student F-1</span>
+        <span class="visa-tag">Green Card</span>
+        <span class="visa-tag">Visitor Visa</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+    <div class="service-card">
+      <span class="flag">🇳🇿</span>
+      <h3>New Zealand Immigration</h3>
+      <p>New Zealand offers a high quality of life and an open immigration program for skilled workers, students, and families.</p>
+      <div class="visa-tags">
+        <span class="visa-tag">Skilled Migrant</span>
+        <span class="visa-tag">Student Visa</span>
+        <span class="visa-tag">Work to Resident</span>
+        <span class="visa-tag">Family Reunion</span>
+      </div>
+      <a href="#contact" class="service-link">Get Details →</a>
+    </div>
+  </div>
+</section>
+
+<!-- JOB ASSISTANCE -->
+<section id="job">
+  <div class="job-wrap">
+    <div class="job-text">
+      <div class="section-tag" style="background:rgba(245,158,11,.15);color:var(--accent);">Job Assistance</div>
+      <h2 class="section-title">Land Your Dream Job Abroad</h2>
+      <p class="section-sub">Getting a visa is just step one. We help you build a career in your new country — from crafting the perfect resume to acing job interviews.</p>
+      <div class="job-features">
+        <div class="job-feature">
+          <div class="job-feature-icon">📄</div>
+          <div>
+            <h4>Professional Resume Building</h4>
+            <p>We craft ATS-optimised resumes tailored to international job markets and industry standards.</p>
+          </div>
+        </div>
+        <div class="job-feature">
+          <div class="job-feature-icon">🔍</div>
+          <div>
+            <h4>International Job Search Support</h4>
+            <p>Access to exclusive job portals, employer networks, and industry connections abroad.</p>
+          </div>
+        </div>
+        <div class="job-feature">
+          <div class="job-feature-icon">🎤</div>
+          <div>
+            <h4>Interview Coaching</h4>
+            <p>Mock interviews, cultural coaching, and personalised feedback to help you land offers.</p>
+          </div>
+        </div>
+        <div class="job-feature">
+          <div class="job-feature-icon">🎓</div>
+          <div>
+            <h4>Credential Evaluation</h4>
+            <p>Get your academic and professional qualifications evaluated for international recognition.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="job-img">
+      <div class="job-img-emoji">💼</div>
+      <h3>Career Abroad Starts Here</h3>
+      <p>Over 1,200 clients placed in international jobs. Don't just move — thrive in your new country with our end-to-end career support.</p>
+      <a href="#contact" class="btn-primary">Start Your Career Journey</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="process-bg">
+  <div class="section-header centered">
+    <div class="section-tag">How It Works</div>
+    <h2 class="section-title">Simple 4-Step Process</h2>
+    <p class="section-sub">We make the immigration process straightforward and transparent. Here's how we take you from inquiry to approval.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step">
+      <div class="step-num">1</div>
+      <h4>Free Consultation</h4>
+      <p>Book a free session with our expert consultants. We assess your profile, goals, and recommend the best immigration pathway.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">2</div>
+      <h4>Documentation</h4>
+      <p>We provide a detailed checklist and guide you in preparing all necessary documents — accurately and completely.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">3</div>
+      <h4>Application Filing</h4>
+      <p>Our team reviews everything and submits your application to the relevant authorities, ensuring zero errors.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">4</div>
+      <h4>Visa Approval 🎉</h4>
+      <p>Track your application in real-time. We handle follow-ups and inform you as soon as your visa is approved.</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:3rem;">
+    <a href="#contact" class="btn-primary">Start Your Process Today →</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-header centered">
+    <div class="section-tag">Success Stories</div>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-sub">Don't just take our word for it — hear from real people who achieved their immigration dreams with Poonam Immigration.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Poonam Immigration made my Canada PR journey completely stress-free. They guided me through every step, and I got my PR in just 8 months! Highly recommended for anyone looking to migrate."</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">RK</div>
+        <div>
+          <div class="reviewer-name">Rahul Kapoor</div>
+          <div class="reviewer-loc">🇨🇦 Canada PR — from Jaipur</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The team was extremely professional and always available to answer my questions. My Australia skilled migration went smoothly. I'm now settled in Melbourne with my family!"</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">PS</div>
+        <div>
+          <div class="reviewer-name">Priya Sharma</div>
+          <div class="reviewer-loc">🇦🇺 Australia Skilled — from Mumbai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Got my Germany Job Seeker Visa with their help. Their job assistance service also helped me land a great software job in Berlin within 3 months of arriving. Amazing service!"</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">AM</div>
+        <div>
+          <div class="reviewer-name">Arjun Mehta</div>
+          <div class="reviewer-loc">🇩🇪 Germany Work Visa — from Pune</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"I was confused about UK visa requirements but Poonam Immigration cleared everything up. The documentation support was exceptional. Got my Skilled Worker Visa without any hassle!"</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">ND</div>
+        <div>
+          <div class="reviewer-name">Neha Desai</div>
+          <div class="reviewer-loc">🇬🇧 UK Skilled Worker — from Ahmedabad</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Their student visa service for New Zealand was outstanding. They helped me choose the right university, prepare documents, and I got my visa in record time. Couldn't be happier!"</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">VT</div>
+        <div>
+          <div class="reviewer-name">Vishal Tiwari</div>
+          <div class="reviewer-loc">🇳🇿 New Zealand Student — from Delhi</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The entire team at Poonam Immigration is like family. They're always available, honest about timelines, and fought hard to get my H1B approved. I'm now working in California!"</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar">SA</div>
+        <div>
+          <div class="reviewer-name">Sunita Agarwal</div>
+          <div class="reviewer-loc">🇺🇸 USA H1B Visa — from Hyderabad</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-bg">
+  <div class="section-header centered">
+    <div class="section-tag">FAQ</div>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-sub">Got questions? We've answered the most common ones below. Still confused? Book a free consultation!</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        How long does the immigration process take?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>It varies by country and visa type. Canada Express Entry can take 6–12 months, Australia 3–9 months, UK Skilled Worker 3–8 weeks, and Germany 2–6 months. We give you an accurate timeline during your free consultation.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        What are the basic eligibility requirements for Canada PR?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>For Canada PR through Express Entry, you typically need a minimum of 1 year of skilled work experience, an IELTS score of 6.0+, and a minimum CRS score. Having a Canadian job offer or provincial nomination significantly boosts your chances.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Do I need IELTS/PTE for all immigration applications?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>Language tests are required for most English-speaking countries like Canada, Australia, UK, and New Zealand. Germany may accept German language certificates. The specific scores required depend on the visa category and your occupation.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Is your initial consultation really free?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>Yes, absolutely! Our first consultation is 100% free. During this 30–45 minute session, our expert consultant will evaluate your profile, suggest suitable visa options, and give you a clear overview of the process — with no strings attached.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Can you help if my visa was previously refused?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>Yes! We have successfully helped many clients who had prior refusals. We analyse the reason for refusal, strengthen your application, and reapply strategically. Please disclose any previous refusals during your consultation for the best advice.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        What documents are typically required?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>Common documents include: valid passport, educational certificates, work experience letters, language test scores (IELTS/PTE), bank statements, police clearance certificate, and medical reports. A detailed, country-specific checklist is provided after your consultation.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        How does your Job Assistance service work?
+        <div class="faq-icon">+</div>
+      </button>
+      <div class="faq-a"><p>Our Job Assistance service includes professional resume writing, LinkedIn profile optimisation, access to international job boards, employer introductions, and mock interview coaching. We work with you from job search to offer acceptance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">Contact Us</div>
+    <h2 class="section-title">Let's Start Your Journey Today</h2>
+    <p class="section-sub">Fill in the form below and one of our consultants will get back to you within 24 hours. Or reach us directly on WhatsApp for a quick reply!</p>
+  </div>
+  <div class="contact-wrap">
+    <div>
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p>We're here Monday to Saturday, 9 AM – 7 PM. Our multilingual team is ready to help you in Hindi, English, and Punjabi.</p>
+      </div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div class="contact-item-text">
+            <div class="label">Phone</div>
+            <div class="val">+91 98765 43210</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <div class="contact-item-text">
+            <div class="label">Email</div>
+            <div class="val">info@poonamimmigration.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div class="contact-item-text">
+            <div class="label">Office</div>
+            <div class="val">2nd Floor, Galaxy Tower, MI Road, Jaipur – 302001</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">⏰</div>
+          <div class="contact-item-text">
+            <div class="label">Hours</div>
+            <div class="val">Mon – Sat: 9:00 AM – 7:00 PM</div>
+          </div>
+        </div>
+      </div>
+      <a href="https://wa.me/919876543210?text=Hi%2C%20I%20need%20immigration%20guidance%20from%20Poonam%20Immigration." class="whatsapp-btn" target="_blank">
+        💬 Chat on WhatsApp
+      </a>
+    </div>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" placeholder="Rahul Sharma" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" placeholder="+91 98765 43210" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address *</label>
+        <input type="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label>Country of Interest</label>
+        <select>
+          <option value="">Select a destination</option>
+          <option>🇨🇦 Canada</option>
+          <option>🇦🇺 Australia</option>
+          <option>🇩🇪 Germany</option>
+          <option>🇬🇧 United Kingdom</option>
+          <option>🇺🇸 United States</option>
+          <option>🇳🇿 New Zealand</option>
+          <option>Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea rows="4" placeholder="Tell us about your immigration goals, current status, or any specific questions..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">📩 Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo" style="margin-bottom:.5rem;display:flex;">
+        <div class="nav-logo-icon">✈️</div>
+        <div class="nav-logo-text" style="color:#fff;">Poonam Immigration<span style="color:rgba(255,255,255,.4);">Visa & Immigration Experts</span></div>
+      </a>
+      <p>Your trusted partner for global immigration since 2012. We've helped 5,000+ families build better lives abroad with expertise, transparency, and care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#job">Job Assistance</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <ul>
+        <li><a href="#services">🇨🇦 Canada</a></li>
+        <li><a href="#services">🇦🇺 Australia</a></li>
+        <li><a href="#services">🇩🇪 Germany</a></li>
+        <li><a href="#services">🇬🇧 United Kingdom</a></li>
+        <li><a href="#services">🇺🇸 United States</a></li>
+        <li><a href="#services">🇳🇿 New Zealand</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <ul>
+        <li><a href="tel:+919876543210">📞 +91 98765 43210</a></li>
+        <li><a href="mailto:info@poonamimmigration.com">📧 info@poonamimmigration.com</a></li>
+        <li><a href="#">📍 MI Road, Jaipur – 302001</a></li>
+        <li><a href="https://wa.me/919876543210" target="_blank">💬 WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Poonam Immigration. All rights reserved. | Privacy Policy | Terms of Service</p>
+    <div class="footer-socials">
+      <a href="#" class="footer-social">f</a>
+      <a href="#" class="footer-social">in</a>
+      <a href="#" class="footer-social">ig</a>
+      <a href="#" class="footer-social">yt</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/919876543210?text=Hi%2C%20I%20need%20immigration%20guidance." class="wa-float" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✅ Message sent! We'll contact you within 24 hours.</div>
+
+<script>
+// Sticky nav shadow
+window.addEventListener('scroll', () => {
+  document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// Mobile menu
+function toggleMenu() {
+  const mn = document.getElementById('mobileNav');
+  mn.style.display = mn.style.display === 'flex' ? 'none' : 'flex';
+}
+function closeMenu() {
+  document.getElementById('mobileNav').style.display = 'none';
+}
+
+// FAQ accordion
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const answer = item.querySelector('.faq-a');
+  const isOpen = item.classList.contains('open');
+
+  // Close all
+  document.querySelectorAll('.faq-item').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-a').style.maxHeight = '0';
+  });
+
+  if (!isOpen) {
+    item.classList.add('open');
+    answer.style.maxHeight = answer.scrollHeight + 'px';
+  }
+}
+
+// Form submit
+function handleSubmit(e) {
+  e.preventDefault();
+  const toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 4000);
+  e.target.reset();
+}
+
+// Smooth reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.service-card, .testimonial-card, .process-step, .faq-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
